@@ -1,8 +1,8 @@
 cask "sharbh" do
   version "0.0.1"
-  sha256 "b45d28736d35ed28b05eac114608ff00883dbe1a8057fb81b2b03a5c4a4e487d"
+  sha256 "788c585d3e68f5f9d33dfd3d335bf5a5c71c862af1d8408060c55a56b50eef41"
 
-  url "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-v0.0.1-macos-universal.dmg",
+  url "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r6/sharbh-v0.0.1-macos-universal.dmg",
       verified: "github.com/SharbhDev/sharbh/"
   name "Sharbh"
   desc "Modular pure-Rust Agentic Development Environment"

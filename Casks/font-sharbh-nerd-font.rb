@@ -1,8 +1,8 @@
 cask "font-sharbh-nerd-font" do
   version "0.0.1"
-  sha256 "2303423ecb742121e36967ad715b78c8c1b12dc5fb27efc7eab656ae5a0b72b8"
+  sha256 "35e69ae4a90f1fe506068ecd8c92ebd8f12b2bc789e3e01988d06fbe88564ccb"
 
-  url "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-fonts-v0.0.1.tar.gz",
+  url "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r6/sharbh-fonts-v0.0.1.tar.gz",
       verified: "github.com/SharbhDev/sharbh/"
   name "Sharbh Nerd Font"
   desc "Clean-room Apache-2.0 Nerd Font suite for Sharbh (Normal, Mono, Strict Mono, Symbols)"
