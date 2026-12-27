@@ -7,7 +7,7 @@ cask "sharbh" do
   desc "Modular pure-Rust Agentic Development Environment"
   homepage "https://sharbh.dev"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Sharbh.app"
 
