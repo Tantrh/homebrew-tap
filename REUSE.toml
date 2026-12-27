@@ -2,7 +2,7 @@
 version = 1
 SPDX-PackageName = "sharbh-homebrew-tap"
 SPDX-PackageSupplier = "Sarvex Jatasra <sarvex.jatasra@gmail.com>"
-SPDX-PackageDownloadLocation = "https://github.com/SharbhDev/homebrew-tap"
+SPDX-PackageDownloadLocation = "https://github.com/Tantrh/homebrew-tap"
 
 [[annotations]]
 path = [

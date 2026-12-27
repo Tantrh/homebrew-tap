@@ -6,22 +6,22 @@ class Shulni < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/SharbhDev/shulni/releases/download/v0.0.1/shulni-v0.0.1-aarch64-apple-darwin.tar.gz"
+      url "https://github.com/Tantrh/shulni/releases/download/v0.0.1/shulni-v0.0.1-aarch64-apple-darwin.tar.gz"
       sha256 "94ac5fc52bc1fef7f64fbeaf08381bcfb7436cc350e38ce64d959107fbd06d36"
     end
     on_intel do
-      url "https://github.com/SharbhDev/shulni/releases/download/v0.0.1/shulni-v0.0.1-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/Tantrh/shulni/releases/download/v0.0.1/shulni-v0.0.1-x86_64-apple-darwin.tar.gz"
       sha256 "3b3d5b01348c37c70ed07adad56c6a4c21fbcc993fec39821af545e4af7b3d04"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/SharbhDev/shulni/releases/download/v0.0.1/shulni-v0.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/Tantrh/shulni/releases/download/v0.0.1/shulni-v0.0.1-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "bce1f08332e65af938249385b78042308f9ce1920b1ead1d822ab8ae858fb5c6"
     end
     on_intel do
-      url "https://github.com/SharbhDev/shulni/releases/download/v0.0.1/shulni-v0.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/Tantrh/shulni/releases/download/v0.0.1/shulni-v0.0.1-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "af6ca97da2bdaf0f069be25bb8a5471b36d89c4b8ca66db04c054700c37992b4"
     end
   end
