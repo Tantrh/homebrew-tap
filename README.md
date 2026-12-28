@@ -4,7 +4,7 @@
 * **Status:** Active
 * **Standard:** ASD-STE100 Issue 9
 
-This repository hosts official Homebrew formulae and casks for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), and [Mandrh](https://github.com/Tantrh/mandrh).
+This repository hosts official Homebrew formulae and casks for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), [Mandrh](https://github.com/Tantrh/mandrh), [Gateway](https://github.com/Tantrh/gateway), [Hub](https://github.com/Tantrh/hub), and [CageBench](https://github.com/Tantrh/cagebench).
 
 ## Install
 
@@ -62,6 +62,36 @@ Install the Mandrh alpha channel:
 brew install Tantrh/tap/mandrh-alpha
 ```
 
+Install the Sharbh Gateway CLI:
+
+```sh
+brew install Tantrh/tap/srx-gateway
+```
+
+Install the Sharbh Hub catalog tool (stable channel):
+
+```sh
+brew install Tantrh/tap/srx-hub
+```
+
+Install the Sharbh Hub catalog tool (alpha channel):
+
+```sh
+brew install Tantrh/tap/srx-hub-alpha
+```
+
+Install the CageBench benchmark CLI (stable channel):
+
+```sh
+brew install Tantrh/tap/cagebench
+```
+
+Install the CageBench alpha channel:
+
+```sh
+brew install Tantrh/tap/cagebench-alpha
+```
+
 Install the macOS Desktop app (stable channel):
 
 ```sh
@@ -84,7 +114,7 @@ brew install --cask Tantrh/tap/font-sharbh-nerd-font
 
 Each GitHub release includes `SHA256SUMS`, `SHA256SUMS.sig`, and GitHub build-provenance attestations.
 
-Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, or `sarvex@mandrh`:
+Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, `sarvex@mandrh`, `sarvex@gateway`, `sarvex@hub`, or `sarvex@cagebench`:
 
 ```sh
 ssh-keygen -Y verify -f allowed_signers -I sarvex@sharbh -n file -s SHA256SUMS.sig < SHA256SUMS
@@ -111,7 +141,7 @@ xattr -dr com.apple.quarantine /Applications/Sharbh.app
 Run the pure-Rust sync command from `Tantrh/sharbh` after each release:
 
 ```sh
-cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh> --tag <v...>
+cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh|gateway|hub|cagebench> --tag <v...>
 ```
 
 ## License
