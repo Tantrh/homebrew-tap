@@ -1,28 +1,28 @@
 class Cagebench < Formula
   desc "Open-source ADE default confinement and MCP boundary benchmark"
   homepage "https://tantrh.com"
-  version "0.0.3"
+  version "0.0.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-aarch64-apple-darwin.tar.gz"
-      sha256 "fea2d08219f0e4af0e2fbeaaa7599ad41ec13a7becb2b10de6c14e397050d1fd"
+      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.1-r3/cagebench-v0.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "513b228bde11bfe4b9503f1b40b04f164b814a86ccd5abf12effa219ca020eb7"
     end
     on_intel do
-      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-x86_64-apple-darwin.tar.gz"
-      sha256 "068f569541a4f3740e23b71c1419ebfd579ad2cdbead3062fd3fa0595976c8c4"
+      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.1-r3/cagebench-v0.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1d354af387bf0d0f55c6b7eef0002fad2ca5eab5ba54ea2c82b5cb54edb326e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d3f220a29632b31a4c3f043dc146a3918f337f0d8ad4c56a1fb614b6de263e25"
+      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.1-r3/cagebench-v0.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "03ebdd3c2edb89d44904ad248a6b6b79b191021babc7b9bbb97a2dceae87f891"
     end
     on_intel do
-      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1ef1575be18f55f473b8423f32d419924deb91d0d5ab12d500ebaf12dedeec24"
+      url "https://github.com/Tantrh/cagebench/releases/download/v0.0.1-r3/cagebench-v0.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b161ea45da631fa28f3bbb9dd3dee76c807687c32af017eeada16fe5c3bcf990"
     end
   end
 
