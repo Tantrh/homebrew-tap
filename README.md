@@ -4,7 +4,7 @@
 * **Status:** Active
 * **Standard:** ASD-STE100 Issue 9
 
-This repository hosts official Homebrew formulae and casks for the Sharbh Trinity: [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), and [Prangri](https://github.com/Tantrh/prangri).
+This repository hosts official Homebrew formulae and casks for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), and [Mandrh](https://github.com/Tantrh/mandrh).
 
 ## Install
 
@@ -50,6 +50,18 @@ Install the Prangri alpha channel:
 brew install Tantrh/tap/prangri-alpha
 ```
 
+Install the Mandrh Agentic OS lifecycle CLI (stable channel):
+
+```sh
+brew install Tantrh/tap/mandrh
+```
+
+Install the Mandrh alpha channel:
+
+```sh
+brew install Tantrh/tap/mandrh-alpha
+```
+
 Install the macOS Desktop app (stable channel):
 
 ```sh
@@ -72,7 +84,7 @@ brew install --cask Tantrh/tap/font-sharbh-nerd-font
 
 Each GitHub release includes `SHA256SUMS`, `SHA256SUMS.sig`, and GitHub build-provenance attestations.
 
-Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, or `sarvex@prangri`:
+Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, or `sarvex@mandrh`:
 
 ```sh
 ssh-keygen -Y verify -f allowed_signers -I sarvex@sharbh -n file -s SHA256SUMS.sig < SHA256SUMS
@@ -99,7 +111,7 @@ xattr -dr com.apple.quarantine /Applications/Sharbh.app
 Run the pure-Rust sync command from `Tantrh/sharbh` after each release:
 
 ```sh
-cargo xtask release publish-taps --repo <sharbh|shulni|prangri> --tag <v...>
+cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh> --tag <v...>
 ```
 
 ## License
